@@ -1,0 +1,21 @@
+{
+  "name": "somewhere",
+  "version": "1.0.0",
+  "description": "Somewhere - a personal location journal",
+  "private": true,
+  "scripts": {
+    "prepare-www": "node scripts/copy-vendor.js",
+    "serve": "npm run prepare-www && npx --yes serve www",
+    "android:add": "npx cap add android && node scripts/patch-android.js",
+    "android:sync": "npm run prepare-www && npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/geolocation": "^6.0.0",
+    "leaflet": "^1.9.4"
+  }
+}

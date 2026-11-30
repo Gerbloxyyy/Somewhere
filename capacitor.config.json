@@ -1,0 +1,6 @@
+{
+  "appId": "com.somewhere.journal",
+  "appName": "Somewhere",
+  "webDir": "www",
+  "android": { "backgroundColor": "#f6f1e7" }
+}
